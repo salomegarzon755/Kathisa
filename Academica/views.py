@@ -218,7 +218,6 @@ def listado_cursos(request):
     total_cursos = cursos.count()
 
    
-
     contexto = {
         'cursos': cursos,
         'total_cursos': total_cursos
